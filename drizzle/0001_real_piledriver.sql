@@ -1,0 +1,20 @@
+CREATE TABLE `recitation_submissions` (
+	`id` int AUTO_INCREMENT NOT NULL,
+	`submissionUid` varchar(64) NOT NULL,
+	`studentName` varchar(128) NOT NULL,
+	`surahNumber` int NOT NULL,
+	`surahName` varchar(64) NOT NULL,
+	`ayahNumber` int NOT NULL,
+	`ayahText` text NOT NULL,
+	`audioUrl` text,
+	`audioDurationSeconds` int,
+	`status` enum('LOCAL_ONLY','SUBMITTED','QUEUED_FOR_AI','READY_FOR_TEACHER','REVIEWED') NOT NULL DEFAULT 'SUBMITTED',
+	`aiStatus` enum('NOT_RUN','PROPOSED_PENDING_EXPERT_REVIEW','BLOCKED_AMBIGUOUS','ERROR') NOT NULL DEFAULT 'NOT_RUN',
+	`aiSuggestionJson` json,
+	`teacherReviewJson` json,
+	`teacherComment` text,
+	`createdAt` timestamp NOT NULL DEFAULT (now()),
+	`reviewedAt` timestamp,
+	CONSTRAINT `recitation_submissions_id` PRIMARY KEY(`id`),
+	CONSTRAINT `recitation_submissions_submissionUid_unique` UNIQUE(`submissionUid`)
+);

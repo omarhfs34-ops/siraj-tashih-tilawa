@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; media-src blob:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>تصحيح التلاوة</title>
+<link rel="stylesheet" href="talib.css">
+<script src="talib.js" defer></script>
+</head>
+<body>
+<main>
+<h1>تصحيح التلاوة</h1>
+<p id="hala" role="status" aria-live="polite">جارٍ التحقق من الرابط ومفتاح الشيخ…</p>
+
+<section id="hifz" hidden>
+<label id="hifzKhana" hidden><input type="checkbox" id="ihfaz"> احفظ رابطي على هذا الجهاز</label>
+<p id="mahfuz" hidden>رابطك محفوظ على هذا الجهاز. <button type="button" id="insa">انسَ رابطي</button></p>
+</section>
+
+<section id="ikhtiyar" hidden>
+<label for="sura">السورة</label>
+<select id="sura"></select>
+<label for="aya">الآية</label>
+<input type="number" id="aya" inputmode="numeric" min="1" step="1" value="1">
+</section>
+
+<section id="tasjil" hidden>
+<p>يُحذف صوتك بعد ثلاثين يومًا من حكم الشيخ، ويبقى الحكم.</p>
+<button type="button" id="ibda">ابدأ التسجيل</button>
+<button type="button" id="awqif" hidden>أوقف التسجيل</button>
+<p id="miqdar"></p>
+<audio id="sama" controls hidden></audio>
+<div id="idhnQism" hidden>
+<label><input type="checkbox" id="idhn"> <span id="idhnNass"></span></label>
+<fieldset id="sahib" hidden>
+<legend id="sahibSual"></legend>
+<label><input type="radio" name="sahib" id="baligh" value="baligh"> <span id="balighNass"></span></label>
+<label><input type="radio" name="sahib" id="saghir" value="saghir"> <span id="saghirNass"></span></label>
+</fieldset>
+</div>
+<button type="button" id="arsil" hidden>أرسل</button>
+<button type="button" id="aid" hidden>أعد التسجيل</button>
+<button type="button" id="hawil" hidden>أعد المحاولة</button>
+</section>
+
+<section id="ahkam" hidden>
+<h2>أحكام الشيخ</h2>
+<p id="ahkamHala" role="status" aria-live="polite">جارٍ جلب الأحكام…</p>
+<ol id="ahkamQaima"></ol>
+</section>
+</main>
+</body>
+</html>

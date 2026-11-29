@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "codes": [
+    { "code": "khafi_qalqala", "label_ar": "قلقلة السواكن" },
+    { "code": "khafi_ghonna", "label_ar": "قصر الغنة" },
+    { "code": "khafi_tafkheem", "label_ar": "تفخيم المرقق" },
+    { "code": "khafi_madd", "label_ar": "زمن المدود" }
+  ],
+  "madd_types": {
+    "NATURAL": "طبيعي",
+    "MONFASEL": "منفصل",
+    "MOTTASEL": "متصل",
+    "AARED": "عارض",
+    "LAZIM": "لازم",
+    "LEEN": "لين"
+  }
+}

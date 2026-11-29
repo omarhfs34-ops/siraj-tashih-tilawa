@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@font-face {
+  font-family: 'QCF4_QBSML';
+  src: url('/fonts/QCF4_QBSML.woff2') format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'QCF4_Hafs_01_W';
+  src: url('/fonts/QCF4_Hafs_01_W.woff2') format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'QCF4_Hafs_02_W';
+  src: url('/fonts/QCF4_Hafs_02_W.woff2') format('woff2');
+  font-display: swap;
+}
+
+:root {
+  --primary: #1B6B5A;
+  --primary-foreground: #F4EFE6;
+  --gold: #C8A84B;
+  --gold-soft: #DFC378;
+  --emerald-deep: #0B1F1A;
+  --emerald-card: #122B24;
+  --parchment: #FDFBF7;
+  --radius: 0.75rem;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background-color: #0B1F1A;
+  color: #F4EFE6;
+}
+
+.font-quran {
+  font-family: 'Amiri', serif;
+}
+
+.font-ruqaa {
+  font-family: 'Aref Ruqaa', serif;
+}
